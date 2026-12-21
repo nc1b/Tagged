@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tagged</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+
+  <header class="intro">
+    <h1>Where does a donated body go?</h1>
+    <p class="write">Intro: one or two sentences that hook the reader with the question.</p>
+    <p class="write content-note">Content note: this is about death and bodies, no graphic images.</p>
+  </header>
+
+  <main>
+    <section id="stage1" class="stage" aria-labelledby="s1-title">
+      <h2 id="s1-title">Build a donor</h2>
+      <p class="write">Explain what the player is about to do and why each choice matters.</p>
+      <div id="donor-controls"></div>
+      <div id="donor-tag"></div>
+    </section>
+
+    <section id="stage2" class="stage" aria-labelledby="s2-title">
+      <h2 id="s2-title">Follow the journey</h2>
+      <p class="write">Set up the guess: where do you think this donor ends up?</p>
+      <div id="journey-guess"></div>
+      <div id="journey-timeline"></div>
+      <div id="journey-challenges"></div>
+    </section>
+
+    <section id="stage3" class="stage" aria-labelledby="s3-title">
+      <h2 id="s3-title">Same donor, different country</h2>
+      <p class="write">Set up the twist: the laws change, the person doesn't.</p>
+      <div id="country-guess"></div>
+      <div id="country-grid"></div>
+    </section>
+
+    <section id="stage4" class="stage" aria-labelledby="s4-title">
+      <h2 id="s4-title">Run the donor program</h2>
+      <p class="write">Explain the player's new job: one year running a medical school's donation office.</p>
+      <div id="program-sim"></div>
+    </section>
+
+    <section id="ending" class="stage" aria-labelledby="end-title">
+      <h2 id="end-title">What this means for you</h2>
+      <p class="write">What to do if you're thinking about donation, and how to talk to family.</p>
+      <div id="sources"></div>
+    </section>
+  </main>
+
+  <aside class="hud" aria-live="polite">
+    <span id="guess-score"></span>
+    <span id="write-count"></span>
+  </aside>
+</body>
+</html>

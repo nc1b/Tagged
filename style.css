@@ -1,0 +1,84 @@
+:root {
+  --linen: #e6ecee;
+  --tag: #fafbf7;
+  --ink: #1b2a38;
+  --muted: #5a6b78;
+  --rule: #b9c6cc;
+  --scrub: #2e6b66;
+
+  --path-organs: #a23b4c;
+  --path-anatomy: #2e6b66;
+  --path-forensic: #5b6b3a;
+  --path-declined: #b7791f;
+
+  --display: "Bricolage Grotesque", system-ui, sans-serif;
+  --body: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --measure: 38rem;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--linen);
+  color: var(--ink);
+  font: 1.125rem/1.6 var(--body);
+}
+
+h1, h2 {
+  font-family: var(--display);
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0 0 1rem;
+}
+h1 { font-size: clamp(2.5rem, 7vw, 4.5rem); letter-spacing: -0.02em; }
+h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); }
+
+.intro, .stage {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 4rem 1.25rem;
+}
+.intro p, .stage > p { max-width: var(--measure); }
+.stage { border-top: 1px solid var(--rule); }
+
+button {
+  font: inherit;
+  color: var(--ink);
+  background: var(--tag);
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  padding: 0.5rem 1.1rem;
+  cursor: pointer;
+}
+button:hover:not(:disabled) { background: var(--ink); color: var(--tag); }
+button:focus-visible { outline: 3px solid var(--scrub); outline-offset: 2px; }
+button:disabled { cursor: default; opacity: 0.55; }
+
+.guess-question { font-weight: 700; }
+.guess-options { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.guess-options button.answer { opacity: 1; border-color: var(--scrub); background: var(--scrub); color: var(--tag); }
+.guess-options button.picked:not(.answer) { opacity: 1; text-decoration: line-through; }
+
+.write {
+  border: 2px dashed var(--path-declined);
+  padding: 0.5rem 0.75rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.hud {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+  text-align: right;
+}
+.hud span:not(:empty) { background: var(--tag); border: 1px solid var(--rule); padding: 0.2rem 0.6rem; border-radius: 0.4rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
